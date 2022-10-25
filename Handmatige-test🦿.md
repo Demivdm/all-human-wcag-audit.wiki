@@ -26,7 +26,7 @@ Omdat de koop en huur knoppen centraal staan is het duidelijk wat het doel van d
 
 **Alles heeft de juiste labels**
 
-Op de Aria labels na, lijkt alles de juiste 
+Op de Aria labels na, lijkt alles de juiste benaming te hebben. In de interactieve knoppen staat ook tekst zodat dit voorgelezen kan worden door de screenreader. 
 
 **Visuele hiërarchie volgt de DOM regel**
 **Keyboard navigatie werkt goed**
