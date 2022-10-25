@@ -1,4 +1,4 @@
-# lighthouse report
+# Lighthouse report
 
 Voor de lighthouse test heb ik de website van [Funda](https://www.funda.nl) gebruikt.
 
