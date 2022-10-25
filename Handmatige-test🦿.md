@@ -41,3 +41,7 @@ Bijna alle interactieve knoppen werken goed en zijn te gebruiken. Alleen de "tot
 ### **Headings and landmarks**
 
 De heading is duidelijk en de pagina begint altijd bij de Homeknop. Vanaf daar kan je makkelijk door het menu heen klikken.
+
+## Screenreader test
+
+Voor de screenreader test heb ik Jaws geinstalleerd en ben ik naar Funda gegaan. Op de homepagina van funda ging alles vrijwel goed met het voorlezen. Toen ik naar een andere pagina binnen Funda probeerde te gaan, lukt het wel om een aantal dingen voor te laten lezen. Ik probeerde de omschrijving van het huis te laten lezen, maar dit lukte helaas niet. Het was veel werk om overal doorheen te tabben voordat ik bij de omschrijving van het huis kon komen. Andere koppelingen waren wel goed, en hadden ook allemaal een naam. Andere belangrijke knoppen zoals de plattegrond of maandkosten werkte allemaal wel.
