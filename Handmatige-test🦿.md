@@ -2,20 +2,20 @@
 
 ## Keyboard test
 
-hier de bevindingen van de keyboard test
+Hieronder vind je de resultaten van de handmatige test.
 
 ### Punten voor handmatige tests:
 
 
-**pagina heeft een logische volgorde voor de tabjes**
+**Pagina heeft een logische volgorde voor de tabjes**
 
 Wanneer je met het keyboard op de tab toets door de website heen klikt is er een duidelijke volgorde bij de tabjes. Je start bij de homeknop en kunt makkelijk door toetsen naar "Kopen" of "Huren". Aangezien de website wordt gebruikt voor het kopen en verhuren van huizen, zijn dit de belangrijkste knoppen. Daarnaast werken de optie knoppen bijna allemaal goed. Je kunt de omlaag toets gebruiken om verschillende opties zoals de prijs te selecteren. De enige knop waarbij dit niet werkt is "Tot geen maximum".
 
-**het verschil tussen wel en niet interactieve knoppen is duidelijk**
+**Het verschil tussen wel en niet interactieve knoppen is duidelijk**
 
 Het verschil tussen de interactieve knoppen is duidelijk doordat er een klein pijltje bij staat waardoor het duidelijk wordt dat er meerdere opties zijn binnen deze knop.
 
-**nieuwe content trekt meteen de aandacht van de gebruiker**
+**Nieuwe content trekt meteen de aandacht van de gebruiker**
 
 Wanneer je op een andere knop klikt veranderd de layout van de pagina en verplaatsen de opties naar de linkerkant van het scherm. Dit zorgt ervoor dat de gebruiker eerder naar de nieuwe content kijkt.
 
