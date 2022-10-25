@@ -29,9 +29,17 @@ Omdat de koop en huur knoppen centraal staan is het duidelijk wat het doel van d
 Op de Aria labels na, lijkt alles de juiste benaming te hebben. In de interactieve knoppen staat ook tekst zodat dit voorgelezen kan worden door de screenreader. 
 
 **Visuele hiërarchie volgt de DOM regel**
+
+DOM staat voor Document Object Model. Dit wordt gebruikt zodat de website hiërarchisch gelezen kan worden door de browser. Door DOM heeft ook te maken met de hoeveel code op de website, minder code maakt de website sneller.
+
 **Keyboard navigatie werkt goed**
 
+Keyboard navigatie van de website werkt goed. Je kunt makkelijk van links naar rechts door de website heen klikken met het toetsenbord.
 
-Interactive elements
+**Interactive elementen**
 
-headings and landmarks
+Bijna alle interactieve knoppen werken goed en zijn te gebruiken. Alleen de "tot maximaal" knop is niet goed doorheen te klikken. Bij de andere knoppen kan je met de pijltjes naar beneden meerdere de opties selecteren.
+
+**Headings and landmarks**
+
+De heading is duidelijk en de pagina begint altijd bij de Homeknop. Vanaf daar kan je makkelijk door het menu heen klikken.
